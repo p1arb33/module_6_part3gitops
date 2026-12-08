@@ -18,7 +18,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: syncer
-          image: ghcr.io/p1arb33/module_6_part3-syncer:0b70235d2d05d7b8625ba460de5e1f68e8060259
+          image: ghcr.io/p1arb33/module_6_part3-syncer:7da73a02efc35e892ed67770928d70c2a00d763f
           env:
             - name: SRC_URI
               value: mongodb://mongo-backend:27017
